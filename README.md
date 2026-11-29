@@ -1,25 +1,18 @@
-# 0xblog
+# Niko Blog
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Engineering notes on applied AI, JavaScript, and distributed systems. Read them at [blog.0xniko.space](https://blog.0xniko.space/).
 
-### Installation
+## Development
 
-```bash
-pnpm install
-```
+Use Node.js 22 and pnpm 10.22.0.
 
-### Local Development
-
-```bash
+```sh
+pnpm install --frozen-lockfile
 pnpm start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```bash
+pnpm typecheck
 pnpm build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+Docusaurus writes the static site to `build/`. GitHub Actions builds pull requests and deploys `main` to GitHub Pages. The site serves [RSS](https://blog.0xniko.space/rss.xml), [Atom](https://blog.0xniko.space/atom.xml), and an [XML sitemap](https://blog.0xniko.space/sitemap.xml).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contributions and [OPEN_SOURCE.md](OPEN_SOURCE.md) for the outstanding licensing and migration work.

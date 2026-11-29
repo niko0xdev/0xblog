@@ -52,7 +52,6 @@ The synergy between these two components allows RAG systems to provide more accu
 4. Content Creation
    RAG can also be used in content creation to generate articles, reports, or creative content based on specific topics or data sets, providing a more efficient and contextually rich writing process.
 
-<!-- truncate -->
 
 ## Understanding RAG with a Workflow Diagram
 

@@ -23,6 +23,8 @@ For example, let's say you're logging access and error logs for each service. If
 
 Maybe the error is informative enough that you don't even need to reproduce it. But if that isn't the case, the correct way to reproduce the error is to know all possible requests in the services that are related to, say, Service B. When you have a correlation request ID, then you only need to look for that ID in the logs. And you'll get all logs from services that were part of the main request to the system. You'll also know which service the main request spends the most time in, if the service is using the cache, if a service is calling other services more than once, and a lot of other interesting details.
 
+<!-- truncate -->
+
 ## Send Logs to a Centralized Location
 
 Let's assume that you're already adding all sorts of useful information to your logs. But it's essential to send logs to a centralized location.

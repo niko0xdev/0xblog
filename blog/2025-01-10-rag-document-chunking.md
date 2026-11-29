@@ -67,7 +67,6 @@ graph TD
 
 - Generation: The retrieved chunks are passed to the generation model, which synthesizes the context from these smaller pieces to produce a coherent response.
 
-<!-- truncate -->
 
 ## How Document Chunking Speeds Up LLMs
 
@@ -88,7 +87,6 @@ While document chunking offers significant speedup, there are a few challenges t
 - Chunking Granularity: Deciding how small or large each chunk should be is crucial. Too small chunks may lose context, while too large chunks may not offer the desired speed benefits.
 - Semantic Integrity: Care must be taken to ensure that chunks retain meaningful and coherent information. Poor chunking can result in fragmented answers or loss of critical context.
 
-<!-- truncate -->
 
 ## Popular Document Chunking Strategies in RAG
 
