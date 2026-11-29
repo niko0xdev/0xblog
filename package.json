@@ -15,25 +15,24 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@docusaurus/core": "3.5.2",
-    "@docusaurus/plugin-content-blog": "^3.5.2",
-    "@docusaurus/plugin-google-gtag": "^3.5.2",
-    "@docusaurus/preset-classic": "3.5.2",
-    "@docusaurus/theme-mermaid": "^3.5.2",
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-mermaid": "3.10.2",
     "@mdx-js/react": "^3.0.0",
     "autoprefixer": "^10.4.20",
     "clsx": "^2.0.0",
     "postcss": "^8.5.23",
-    "preset-classic~": "link:\u001b[200~@docusaurus/preset-classic~",
     "prism-react-renderer": "^2.3.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "tailwindcss": "^3.4.10"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "3.5.2",
-    "@docusaurus/tsconfig": "3.5.2",
-    "@docusaurus/types": "3.5.2",
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/theme-classic": "3.10.2",
+    "@docusaurus/tsconfig": "3.10.2",
+    "@docusaurus/types": "3.10.2",
+    "@types/node": "^22.5.4",
     "typescript": "~5.5.2"
   },
   "browserslist": {
@@ -49,12 +48,7 @@
     ]
   },
   "engines": {
-    "node": ">=18.0"
+    "node": ">=22"
   },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "core-js",
-      "core-js-pure"
-    ]
-  }
+  "packageManager": "pnpm@10.22.0"
 }

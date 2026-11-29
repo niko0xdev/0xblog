@@ -17,6 +17,8 @@ As the amount of services in a microservice architecture rises, complexity natur
 
 To effectively deal with the challenges of system errors, request chain breakdowns, or even simply to stay on top of your system architecture, logging is a vital tool. It is undeniable that it is the cornerstone of maintaining and debugging your app efficiently. All these questions are hard to answer if you don’t have good, meaningful logs.
 
+<!-- truncate -->
+
 ## Why we need a Centralized Log Management (CLM) for microservice architecture?
 
 ![microservice architecture](/img/clm/microservices-architecture.png)

@@ -68,3 +68,12 @@
   list-style: revert;
   padding-left: 1rem;
 }
+
+/* Keep adjacent author links large enough to select on touch screens. */
+article header a[class*="authorSocialLink"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+}

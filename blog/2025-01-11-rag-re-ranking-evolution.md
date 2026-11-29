@@ -65,7 +65,6 @@ To understand the role of re-ranking in RAG, let's break down the process:
 
 - Final Response: The user receives a coherent and contextually relevant answer, based on the documents prioritized by the re-ranking phase.
 
-<!-- truncate -->
 
 ## Re-ranking strategies
 

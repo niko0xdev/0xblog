@@ -1,6 +1,7 @@
 ---
 title: Using rxjs effective in javascript client side (browser)
 subtitle: ReactiveX JS
+description: Use RxJS observables and operators to manage asynchronous JavaScript in the browser.
 tags: [javascript, rxjs]
 authors: [niko]
 ---
