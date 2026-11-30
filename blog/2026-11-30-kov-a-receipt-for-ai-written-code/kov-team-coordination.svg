@@ -68,5 +68,5 @@
   <text class="node-detail" x="308" y="233">Contract and commit</text>
   <rect class="node" x="532" y="180" width="200" height="72" rx="8"/>
   <text class="node-name" x="548" y="209">Review and CI</text>
-  <text class="node-detail" x="548" y="233">Evidence for each commit</text>
+  <text class="node-detail" x="548" y="233">Commit evidence</text>
 </svg>
