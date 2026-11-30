@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" width="760" height="308" role="img" aria-labelledby="kov-delivery-title kov-delivery-desc">
   <title id="kov-delivery-title">Where the result can take you</title>
-  <desc id="kov-delivery-desc">Local verification can finish with LOCAL_DONE. A protected CI verifier evaluates approval, evidence and repository controls before determining merge eligibility.</desc>
+  <desc id="kov-delivery-desc">Local verification can finish with LOCAL_DONE. A protected CI verifier evaluates approval, evidence, and repository controls before determining merge eligibility.</desc>
   <defs>
     <style>svg {
   --paper: #fafafa;

@@ -52,7 +52,7 @@ Once the required checks and any required review have passed, `kov finish` write
 
 I’d try `local_only` on a scratch repository first. A successful finish gives me `LOCAL_DONE` and a report I can inspect. I can then decide how much of that workflow is worth keeping for day-to-day changes.
 
-![Local verification can finish with LOCAL_DONE. A protected CI verifier evaluates approval, evidence and repository controls before determining merge eligibility.](./kov-delivery.svg)
+![Local verification can finish with LOCAL_DONE. A protected CI verifier evaluates approval, evidence, and repository controls before determining merge eligibility.](./kov-delivery.svg)
 
 For a protected merge, the verifier needs authenticated approval and trusted evidence for the exact candidate, along with the branch and merge-queue controls your policy requires. The GitHub workflow in the repo is a starting point. It requires a separately wired verifier and trusted inputs before it can issue that decision.
 
