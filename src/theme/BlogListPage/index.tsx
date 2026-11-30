@@ -11,6 +11,14 @@ const formatDate = new Intl.DateTimeFormat('en', {
   day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
 });
 
+// Heading fragments shared by the previous index, when summaries rendered MDX.
+const excerptAnchors: Record<string, string> = {
+  '/2020/07/31/quick-report-pdf-with-nodejs-chartjs/': 'build-quick-report-on-nodejs-server-side-with-ejs-template-and-chartjs',
+  '/2020/10/19/microservice-monitoring-log-centralization/': 'problems',
+  '/2020/10/31/microservice-monitoring-application-logs/': 'correlate-requests-with-a-unique-id',
+  '/2024/09/08/migrate-personal-blog-to-docusaurus-after-5-years-with-jekyll/': 'reflecting-on-5-years-with-jekyll-why-i-migrated-my-engineering-blog-to-docusaurus',
+};
+
 export default function BlogListPage(props: Props) {
   const {metadata, items} = props;
   const firstPage = metadata.permalink === '/';
@@ -34,7 +42,7 @@ export default function BlogListPage(props: Props) {
 
         <ol className="nk-post-list">
           {items.map(({content: {metadata: post}}) => (
-            <li key={post.permalink}>
+            <li key={post.permalink} id={excerptAnchors[post.permalink]}>
               <article className="nk-index-entry">
                 <p className="nk-entry-meta">
                   <time dateTime={new Date(post.date).toISOString()}>{formatDate.format(new Date(post.date))}</time>

@@ -132,3 +132,7 @@ a[class*="authorSocialLink"] { display: inline-grid; place-items: center; min-wi
 @media (min-width: 997px) {
   .nk-mobile-toc { display: none; }
 }
+
+.navbar a[target="_self"] svg { display: none; }
+.nk-mermaid { min-height: 7rem; }
+.nk-post-list > li[id], .markdown span[id] { scroll-margin-top: calc(var(--nk-header) + 1rem); }

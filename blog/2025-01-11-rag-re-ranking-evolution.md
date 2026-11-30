@@ -191,7 +191,7 @@ By carefully considering these factors, you can select the most effective re-ran
 - [RAG: A New Era of Language Model Integration](https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/)
 - [Microsoft Azure: Overview of Retrieval-Augmented Generation](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
 - [Dense Passage Retrieval for Open-Domain Question Answering](https://arxiv.org/abs/2004.04906)
-- [Learning to Rank with Neural Networks: RankNet](https://www.microsoft.com/en-us/research/wp-content/uploads/2007/01/RankNet-Technical-Report.pdf)
+- [Learning to Rank with Neural Networks: RankNet](https://www.microsoft.com/en-us/research/publication/learning-to-rank-using-gradient-descent/)
 - [BERT for Re-ranking: Understanding How Transformers Work in Information Retrieval](https://towardsdatascience.com/using-bert-for-re-ranking-information-retrieval-cf097d9a5899)
 - [BM25: Probabilistic Ranking Function](https://en.wikipedia.org/wiki/BM25)
 - [XGBoost: A Comprehensive Guide](https://xgboost.readthedocs.io/en/latest/)
