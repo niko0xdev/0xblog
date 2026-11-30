@@ -42,7 +42,7 @@ export default function BlogListPage(props: Props) {
 
         <ol className="nk-post-list">
           {items.map(({content: {metadata: post}}) => (
-            <li key={post.permalink} id={excerptAnchors[post.permalink]}>
+            <li key={post.permalink} id={excerptAnchors[post.permalink.endsWith("/") ? post.permalink : `${post.permalink}/`]}>
               <article className="nk-index-entry">
                 <p className="nk-entry-meta">
                   <time dateTime={new Date(post.date).toISOString()}>{formatDate.format(new Date(post.date))}</time>
