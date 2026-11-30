@@ -25,7 +25,7 @@ Metrics give us insights into the historical and current state of a system. Sinc
 
 Metrics contain low-resolution data. This may include a count of parameters (such as requests, errors, and so on) and measures of resources (such as CPU and memory utilization).
 
-[![/img/clm/grafana-dashboard.png](/img/clm/grafana-dashboard.png)](/img/clm/grafana-dashboard.png)
+<a href="/img/clm/grafana-dashboard.png"><img src="/img/clm/grafana-dashboard.png" alt="Grafana dashboard with microservice resource metrics" loading="lazy" /></a>
 
 ## The Cost of Logs and Metrics
 

@@ -1,19 +1,164 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
-
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
-
+ai-agent:
+  label: "ai-agent"
+  permalink: /ai-agent
+  description: "Engineering articles about autonomous agents and their runtime capabilities."
+ai-series:
+  label: "ai-series"
+  permalink: /ai-series
+  description: "The applied AI series on retrieval, ranking, chunking, and agent harnesses."
+ai:
+  label: "ai"
+  permalink: /ai
+  description: "Engineering notes on applied AI, RAG, and AI-assisted development."
+array:
+  label: "array"
+  permalink: /array
+  description: "Practical notes on transforming JavaScript arrays."
+async:
+  label: "async"
+  permalink: /async
+  description: "Asynchronous JavaScript, task execution, and the browser."
+backend:
+  label: "backend"
+  permalink: /backend
+  description: "Backend engineering examples for producing reports and working with Node.js."
+blog:
+  label: "blog"
+  permalink: /blog
+  description: "Notes about maintaining and migrating this engineering blog."
+chartjs:
+  label: "chartjs"
+  permalink: /chartjs
+  description: "Using Chart.js in server-side reporting workflows."
+chunker:
+  label: "chunker"
+  permalink: /chunker
+  description: "Choosing and applying document chunkers for retrieval pipelines."
+chunking:
+  label: "chunking"
+  permalink: /chunking
+  description: "Techniques for splitting documents into useful retrieval units."
+coding-agent:
+  label: "coding-agent"
+  permalink: /coding-agent
+  description: "Engineering practices for coding agents and eval-driven development."
 docusaurus:
-  label: Docusaurus
+  label: "docusaurus"
   permalink: /docusaurus
-  description: Docusaurus tag description
-
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+  description: "Notes on migrating an engineering publication to Docusaurus."
+evaluation:
+  label: "evaluation"
+  permalink: /evaluation
+  description: "Software and AI-agent evaluation in real development workflows."
+harness:
+  label: "harness"
+  permalink: /harness
+  description: "Agent harnesses, their runtime interfaces, and how to evaluate them."
+javascript:
+  label: "javascript"
+  permalink: /javascript
+  description: "Practical JavaScript notes covering arrays, RxJS, async work, and service workers."
+logging:
+  label: "logging"
+  permalink: /logging
+  description: "Strategies for collecting, correlating, and centralising application logs."
+logs:
+  label: "logs"
+  permalink: /logs
+  description: "Working with application logs in distributed systems."
+map:
+  label: "map"
+  permalink: /map
+  description: "Examples of transforming JavaScript arrays with map."
+microservice:
+  label: "microservice"
+  permalink: /microservice
+  description: "Designing observable microservice applications and their supporting infrastructure."
+microservices:
+  label: "microservices"
+  permalink: /microservices
+  description: "Monitoring distributed microservices with metrics, logs, and traces."
+monitoing:
+  label: "monitoing"
+  permalink: /monitoing
+  description: "Archived tag for articles on monitoring metrics, logs, and request traces."
+monitors:
+  label: "monitors"
+  permalink: /monitors
+  description: "Monitoring services, infrastructure resources, and application behaviour."
+multi-thread:
+  label: "multi-thread"
+  permalink: /multi-thread
+  description: "Concurrency patterns and common mistakes in multithreaded development."
+multi:
+  label: "multi"
+  permalink: /multi
+  description: "Notes on multithreading and concurrent execution."
+nodejs:
+  label: "nodejs"
+  permalink: /nodejs
+  description: "Node.js examples for engineering teams, including server-side document generation."
+pdf:
+  label: "pdf"
+  permalink: /pdf
+  description: "Generating PDF reports from Node.js applications."
+quality-engineering:
+  label: "quality-engineering"
+  permalink: /quality-engineering
+  description: "Evaluation and quality practices for AI-assisted software delivery."
+rag:
+  label: "rag"
+  permalink: /rag
+  description: "Retrieval-augmented generation, from initial architecture to chunking and reranking."
+re-ranking:
+  label: "re-ranking"
+  permalink: /re-ranking
+  description: "Improving retrieval relevance by reranking search results."
+reduce:
+  label: "reduce"
+  permalink: /reduce
+  description: "JavaScript reduce examples for aggregating arrays."
+report:
+  label: "report"
+  permalink: /report
+  description: "Building reports with Node.js, EJS, charts, and PDF output."
+reranker:
+  label: "reranker"
+  permalink: /reranker
+  description: "Practical notes on rerankers in retrieval-augmented generation systems."
+rxjs:
+  label: "rxjs"
+  permalink: /rxjs
+  description: "Using RxJS observables and operators for asynchronous browser code."
+sdlc:
+  label: "sdlc"
+  permalink: /sdlc
+  description: "How agent harnesses and evaluations fit into the software development lifecycle."
+service worker:
+  label: "service worker"
+  permalink: /service-worker
+  description: "Service worker lifecycle and browser caching strategies."
+sw:
+  label: "sw"
+  permalink: /sw
+  description: "Client-side caching and request handling with service workers."
+sync:
+  label: "sync"
+  permalink: /sync
+  description: "The distinction between synchronous and asynchronous execution in JavaScript."
+threading:
+  label: "threading"
+  permalink: /threading
+  description: "Threading fundamentals and mistakes to avoid in concurrent applications."
+traces:
+  label: "traces"
+  permalink: /traces
+  description: "Observing request paths across distributed services with trace data."
+tracing:
+  label: "tracing"
+  permalink: /tracing
+  description: "Distributed tracing, spans, and request correlation across microservices."
+workbox:
+  label: "workbox"
+  permalink: /workbox
+  description: "Using Workbox and service worker caching strategies in web applications."

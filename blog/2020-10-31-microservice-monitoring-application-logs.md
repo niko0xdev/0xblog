@@ -91,7 +91,7 @@ Because microservices logs are often structured in multiple ways, trying to sear
 
 Make sure all the fields available in the logs are searchable. For example, If you get ahold of the correlation ID, you can search all the logs based on that t to find out the request flow.
 
-[![elk-logs.jpg](/img/clm/elk-logs.jpg)](/img/clm/elk-logs.jpg)
+<a href="/img/clm/elk-logs.jpg"><img src="/img/clm/elk-logs.jpg" alt="Log aggregation pipeline using the ELK stack" loading="lazy" /></a>
 
 The amount of logs collected is usually very large. Therefore, we need to optimize the storage and especially ensure query performance. To do that we need to indexing logs data before putting it into durable storage.
 For example, we use ELK to collect and process logs. We will index on Elasticsearch.
@@ -104,7 +104,7 @@ Log visualization illustrates aggregated information for the services. This info
 
 ### Data partitioning to optimize storage cost
 
-[![data-partition-storage.png](/img/clm/data-partition-storage.png)](/img/clm/data-partition-storage.png)
+<a href="/img/clm/data-partition-storage.png"><img src="/img/clm/data-partition-storage.png" alt="Partitioned storage for centralised application logs" loading="lazy" /></a>
 
 With a huge amount of data from logs, the problem of optimizing storage costs is a big problem. According to the design pattern for big data storage, we will partition the data by query terms, including:
 

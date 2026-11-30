@@ -37,7 +37,7 @@ Based on usage goals and lifecycle round, CLM divided logs data into 3 main cate
 - Logs & Events
 - Traces
 
-[![three_pillars_observability.jpg](/img/clm/three_pillars_observability.png)](/img/clm/three_pillars_observability.png)
+<a href="/img/clm/three_pillars_observability.png"><img src="/img/clm/three_pillars_observability.png" alt="The three pillars of observability: metrics, logs, and traces" loading="lazy" /></a>
 
 ### 1. Metrics
 
