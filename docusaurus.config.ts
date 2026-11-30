@@ -7,7 +7,7 @@ import { themeBootstrap } from "./src/styles/theme-bootstrap";
 const config: Config = {
   title: "Niko Blog",
   tagline: "Engineering notes on applied AI, JavaScript, and distributed systems",
-  favicon: "img/favicon.ico",
+  favicon: "favicon-96x96.png",
 
   // Set the production url of your site here
   url: "https://blog.0xniko.space",
@@ -21,7 +21,10 @@ const config: Config = {
   organizationName: "niko0xdev", // Usually your GitHub org/user name.
   projectName: "0xblog", // Usually your repo name.
 
-  headTags: [{ tagName: "script", attributes: {}, innerHTML: themeBootstrap }],
+  headTags: [
+    { tagName: "script", attributes: {}, innerHTML: themeBootstrap },
+    { tagName: "link", attributes: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } },
+  ],
 
   onBrokenLinks: "throw",
   onBrokenAnchors: "throw",
