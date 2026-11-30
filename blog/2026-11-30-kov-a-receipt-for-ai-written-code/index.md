@@ -12,13 +12,19 @@ That’s the problem I’m building Kov for. I use *100× engineer* as shorthand
 
 <!-- truncate -->
 
-## The work between two pull requests
+## The problem with one epic and three separate branches
 
 In the example above, the billing agent might discover that authentication normalises the webhook’s idempotency key. It could make a small edit there and get its tests to pass. Meanwhile, the authentication team is replacing that very code. Git might flag a conflict if both changes touch the same lines. It could also merge them cleanly and leave the two branches with incompatible assumptions about the key.
 
+![Billing, authentication, and events engineers work on the same payments epic. Their branches can pass independently even when they disagree about the shared payment key. The reviewer has to recover ownership and find out what ran on the combined change.](./kov-epic-problem.svg)
+
+## How Kov helps the team work through the epic
+
 I want the billing engineer to see that decision while there’s still time to make it. The agent can raise the dependency while keeping its candidate inside the approved scope. The two owners can agree who owns key normalisation and where to prove it works. If that changes what the task permits, they can amend the contract and review it again. Once work lands together, the evidence needs to be about the code as it will actually land.
 
-![Three teams contribute contracts and commits. Kov checks each candidate and produces evidence for reviewers and protected CI.](./kov-team-coordination.svg)
+![The team agrees ownership, dependencies, and checks, then approves a contract for each task. Kov checks each candidate. A failure goes back for a decision or repair. Passing evidence goes to review and protected CI for the integrated candidate.](./kov-epic-solution.svg)
+
+I’d keep the shared epic in the team’s tracker and give each workstream its own Kov task and worktree. The task owners agree where key normalisation lives. The billing contract can then point to the expected key behaviour and test the retry without editing the authentication code.
 
 Kov gives those conversations a record that can travel with the work. A contract identifies the task, the base commit, the paths an agent may change, and the checks the result must pass. A teammate taking over can read the agreement and the current finding from the worktree. A reviewer can open the report and trace a result to the commit it came from. Both can go straight to the decision they need to make.
 

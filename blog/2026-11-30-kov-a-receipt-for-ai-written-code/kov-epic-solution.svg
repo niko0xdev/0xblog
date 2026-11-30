@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 505" width="640" height="505" role="img" aria-labelledby="kov-epic-solution-title kov-epic-solution-desc" id="kov-epic-solution-root">
+  <title id="kov-epic-solution-title">One epic, verified handoffs</title>
+  <desc id="kov-epic-solution-desc">Engineers agree ownership, dependencies, and checks for a shared epic. Each task yields its own approved contract and commit. Kov checks scope and tests per task, producing commit-bound evidence or a finding. Reviewers and protected CI verify the integrated candidate.</desc>
+  <defs>
+      <style>#kov-epic-solution-root .field { fill: var(--paper); stroke: var(--rule); }
+      #kov-epic-solution-root .node { fill: var(--card); stroke: var(--rule); }
+      #kov-epic-solution-root .focus { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.7; }
+      #kov-epic-solution-root .link { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+      #kov-epic-solution-root .arrowhead { fill: var(--muted); }
+      #kov-epic-solution-root .diagram-heading { fill: var(--ink); font-size: 25px; font-weight: 680; }
+      #kov-epic-solution-root .lane-label { fill: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; }
+      #kov-epic-solution-root .node-name { fill: var(--ink); font-size: 21px; font-weight: 660; }
+      #kov-epic-solution-root .node-detail { fill: var(--muted); font-size: 16px; }
+      #kov-epic-solution-root .code-label { fill: var(--ink); font-family: ui-monospace, monospace; font-size: 19px; font-weight: 650; }</style>
+    <style>svg {
+  --paper: #fafafa;
+  --card: #ffffff;
+  --ink: #1f1e21;
+  --muted: #525252;
+  --rule: #d4d4d4;
+  --accent: #3358d4;
+  --accent-tint: #edf1ff;
+  font-family: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  svg {
+    --paper: #1f1e21;
+    --card: #2a292d;
+    --ink: #fafafa;
+    --muted: #bdbdbd;
+    --rule: #48474d;
+    --accent: #8da4ef;
+    --accent-tint: #292f48;
+  }
+}
+.field { fill: var(--paper); stroke: var(--rule); }
+.node { fill: var(--card); stroke: var(--rule); }
+.focus { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.7; }
+.link { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+.arrowhead { fill: var(--muted); }
+.diagram-heading { fill: var(--ink); font-size: 25px; font-weight: 680; }
+.lane-label { fill: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; }
+.node-name { fill: var(--ink); font-size: 21px; font-weight: 660; }
+.node-detail { fill: var(--muted); font-size: 16px; }
+.code-label { fill: var(--ink); font-family: ui-monospace, monospace; font-size: 19px; font-weight: 650; }</style>
+    <marker id="kov-epic-solution-kov-epic-solution-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="arrowhead" d="M0 0 L8 4 L0 8 Z"/>
+    </marker>
+  </defs>
+  <rect class="field" x="0.5" y="0.5" width="639" height="504" rx="14"/>
+  <text class="diagram-heading" x="28" y="48">One epic, verified handoffs</text>
+  <path class="link" d="M120 150 V182" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M320 150 V182" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M520 150 V182" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M120 256 V294" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M320 256 V294" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M520 256 V294" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M168 368 V406" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <path class="link" d="M472 368 V406" marker-end="url(#kov-epic-solution-kov-epic-solution-arrow)"/>
+  <rect class="node" x="24" y="78" width="592" height="72" rx="8"/>
+  <text class="node-name" x="40" y="107">Reliable payments epic</text>
+  <text class="node-detail" x="40" y="131">Engineers agree ownership, dependencies, and checks</text>
+  <rect class="node" x="24" y="184" width="192" height="72" rx="8"/>
+  <text class="node-name" x="40" y="213">Billing task</text>
+  <text class="node-detail" x="40" y="237">Prove retry behaviour</text>
+  <rect class="node" x="224" y="184" width="192" height="72" rx="8"/>
+  <text class="node-name" x="240" y="213">Auth task</text>
+  <text class="node-detail" x="240" y="237">Own key normalisation</text>
+  <rect class="node" x="424" y="184" width="192" height="72" rx="8"/>
+  <text class="node-name" x="440" y="213">Events task</text>
+  <text class="node-detail" x="440" y="237">Check event payload</text>
+  <rect class="focus" x="24" y="296" width="592" height="72" rx="8"/>
+  <text class="node-name" x="40" y="325">Kov checks each task</text>
+  <text class="node-detail" x="40" y="349">Approved scope, gate results, and evidence for the commit</text>
+  <rect class="node" x="24" y="408" width="288" height="72" rx="8"/>
+  <text class="node-name" x="40" y="437">Scope or check fails</text>
+  <text class="node-detail" x="40" y="461">Owner decides or agent repairs</text>
+  <rect class="node" x="328" y="408" width="288" height="72" rx="8"/>
+  <text class="node-name" x="344" y="437">Task checks pass</text>
+  <text class="node-detail" x="344" y="461">Review and CI check the merge SHA</text>
+</svg>
