@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 276" width="760" height="276" role="img" aria-labelledby="kov-roles-title kov-roles-desc">
+  <title id="kov-roles-title">Who does what</title>
+  <desc id="kov-roles-desc">A human-approved agreement and a commit from the coding agent enter Kov, which checks the candidate and records the results.</desc>
+  <defs>
+    <style>svg {
+  --paper: #fafafa;
+  --card: #ffffff;
+  --ink: #1f1e21;
+  --muted: #525252;
+  --rule: #d4d4d4;
+  --accent: #3358d4;
+  --accent-tint: #edf1ff;
+  font-family: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  svg {
+    --paper: #1f1e21;
+    --card: #2a292d;
+    --ink: #fafafa;
+    --muted: #bdbdbd;
+    --rule: #48474d;
+    --accent: #8da4ef;
+    --accent-tint: #292f48;
+  }
+}
+.field { fill: var(--paper); stroke: var(--rule); }
+.node { fill: var(--card); stroke: var(--rule); }
+.focus { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.7; }
+.link { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+.arrowhead { fill: var(--muted); }
+.diagram-heading { fill: var(--ink); font-size: 25px; font-weight: 680; }
+.lane-label { fill: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; }
+.node-name { fill: var(--ink); font-size: 19px; font-weight: 660; }
+.node-detail { fill: var(--muted); font-size: 15px; }
+.code-label { fill: var(--ink); font-family: ui-monospace, monospace; font-size: 19px; font-weight: 650; }</style>
+    <marker id="kov-roles-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="arrowhead" d="M0 0 L8 4 L0 8 Z"/>
+    </marker>
+  </defs>
+  <rect class="field" x="0.5" y="0.5" width="759" height="275" rx="14"/>
+  <text class="diagram-heading" x="28" y="48">Who does what</text>
+  <path class="link" d="M248 115 H266 Q274 115 274 123 V138 Q274 146 282 146 H302" marker-end="url(#kov-roles-arrow)"/>
+  <path class="link" d="M248 207 H266 Q274 207 274 199 V184 Q274 176 282 176 H302" marker-end="url(#kov-roles-arrow)"/>
+  <path class="link" d="M484 161 H530" marker-end="url(#kov-roles-arrow)"/>
+  <rect class="node" x="28" y="80" width="220" height="72" rx="8"/>
+  <text class="node-name" x="44" y="109">Human approval</text>
+  <text class="node-detail" x="44" y="133">Scope and checks</text>
+  <rect class="node" x="28" y="172" width="220" height="72" rx="8"/>
+  <text class="node-name" x="44" y="201">Coding agent</text>
+  <text class="node-detail" x="44" y="225">Commits the change</text>
+  <rect class="focus" x="304" y="125" width="180" height="72" rx="8"/>
+  <text class="node-name" x="320" y="154">Kov</text>
+  <text class="node-detail" x="320" y="178">Checks the candidate</text>
+  <rect class="node" x="532" y="125" width="200" height="72" rx="8"/>
+  <text class="node-name" x="548" y="154">Recorded results</text>
+  <text class="node-detail" x="548" y="178">Findings and evidence</text>
+</svg>
