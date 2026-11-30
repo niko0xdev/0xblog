@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 276" width="760" height="276" role="img" aria-labelledby="kov-verification-subject-title kov-verification-subject-desc">
+  <title id="kov-verification-subject-title">What the evidence is tied to</title>
+  <desc id="kov-verification-subject-desc">Kov combines the approved contract and policy digests with the candidate commit and tree IDs to identify the subject of a receipt.</desc>
+  <defs>
+    <style>svg {
+  --paper: #fafafa;
+  --card: #ffffff;
+  --ink: #1f1e21;
+  --muted: #525252;
+  --rule: #d4d4d4;
+  --accent: #3358d4;
+  --accent-tint: #edf1ff;
+  font-family: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  svg {
+    --paper: #1f1e21;
+    --card: #2a292d;
+    --ink: #fafafa;
+    --muted: #bdbdbd;
+    --rule: #48474d;
+    --accent: #8da4ef;
+    --accent-tint: #292f48;
+  }
+}
+.field { fill: var(--paper); stroke: var(--rule); }
+.node { fill: var(--card); stroke: var(--rule); }
+.focus { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.7; }
+.link { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+.arrowhead { fill: var(--muted); }
+.diagram-heading { fill: var(--ink); font-size: 25px; font-weight: 680; }
+.lane-label { fill: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; }
+.node-name { fill: var(--ink); font-size: 19px; font-weight: 660; }
+.node-detail { fill: var(--muted); font-size: 15px; }
+.code-label { fill: var(--ink); font-family: ui-monospace, monospace; font-size: 19px; font-weight: 650; }</style>
+    <marker id="kov-verification-subject-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="arrowhead" d="M0 0 L8 4 L0 8 Z"/>
+    </marker>
+  </defs>
+  <rect class="field" x="0.5" y="0.5" width="759" height="275" rx="14"/>
+  <text class="diagram-heading" x="28" y="48">What the evidence is tied to</text>
+  <path class="link" d="M244 115 H259 Q267 115 267 123 V138 Q267 146 275 146 H290" marker-end="url(#kov-verification-subject-arrow)"/>
+  <path class="link" d="M244 207 H259 Q267 207 267 199 V184 Q267 176 275 176 H290" marker-end="url(#kov-verification-subject-arrow)"/>
+  <path class="link" d="M526 161 H566" marker-end="url(#kov-verification-subject-arrow)"/>
+  <rect class="node" x="28" y="80" width="216" height="72" rx="8"/>
+  <text class="node-name" x="44" y="109">Contract and policy</text>
+  <text class="node-detail" x="44" y="133">Canonical digests</text>
+  <rect class="node" x="28" y="172" width="216" height="72" rx="8"/>
+  <text class="node-name" x="44" y="201">Commit and tree</text>
+  <text class="node-detail" x="44" y="225">Git object IDs</text>
+  <rect class="focus" x="292" y="125" width="234" height="72" rx="8"/>
+  <text class="node-name" x="308" y="154">Verification subject</text>
+  <text class="node-detail" x="308" y="178">Identifies what was checked</text>
+  <rect class="node" x="568" y="125" width="164" height="72" rx="8"/>
+  <text class="node-name" x="584" y="154">Receipt</text>
+  <text class="node-detail" x="584" y="178">Result and subject</text>
+</svg>
