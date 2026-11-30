@@ -80,6 +80,7 @@ a { text-underline-offset: 0.2em; }
 .markdown table { display: block; }
 .markdown pre { overflow-wrap: normal; }
 .markdown blockquote { color: var(--nk-muted-fg); background: var(--nk-surface); border-inline-start: 2px solid var(--nk-border); padding: 0.8rem 1rem; }
+[class*="authorSocials"] { height: auto; min-height: 2rem; overflow: visible; }
 a[class*="authorSocialLink"] { display: inline-grid; place-items: center; min-width: 2rem; min-height: 2rem; }
 
 @media (min-width: 997px) {
