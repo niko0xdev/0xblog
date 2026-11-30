@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 369" width="760" height="369" role="img" aria-labelledby="kov-team-coordination-title kov-team-coordination-desc" id="kov-team-coordination-root">
+  <title id="kov-team-coordination-title">Parallel work, shared review</title>
+  <desc id="kov-team-coordination-desc">Three teams contribute contracts and commits. Kov checks each candidate and produces evidence for reviewers and protected CI.</desc>
+  <defs>
+      <style>#kov-team-coordination-root .field { fill: var(--paper); stroke: var(--rule); }
+      #kov-team-coordination-root .node { fill: var(--card); stroke: var(--rule); }
+      #kov-team-coordination-root .focus { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.7; }
+      #kov-team-coordination-root .link { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+      #kov-team-coordination-root .arrowhead { fill: var(--muted); }
+      #kov-team-coordination-root .diagram-heading { fill: var(--ink); font-size: 25px; font-weight: 680; }
+      #kov-team-coordination-root .lane-label { fill: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; }
+      #kov-team-coordination-root .node-name { fill: var(--ink); font-size: 19px; font-weight: 660; }
+      #kov-team-coordination-root .node-detail { fill: var(--muted); font-size: 15px; }
+      #kov-team-coordination-root .code-label { fill: var(--ink); font-family: ui-monospace, monospace; font-size: 19px; font-weight: 650; }</style>
+    <style>svg {
+  --paper: #fafafa;
+  --card: #ffffff;
+  --ink: #1f1e21;
+  --muted: #525252;
+  --rule: #d4d4d4;
+  --accent: #3358d4;
+  --accent-tint: #edf1ff;
+  font-family: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  svg {
+    --paper: #1f1e21;
+    --card: #2a292d;
+    --ink: #fafafa;
+    --muted: #bdbdbd;
+    --rule: #48474d;
+    --accent: #8da4ef;
+    --accent-tint: #292f48;
+  }
+}
+.field { fill: var(--paper); stroke: var(--rule); }
+.node { fill: var(--card); stroke: var(--rule); }
+.focus { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.7; }
+.link { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+.arrowhead { fill: var(--muted); }
+.diagram-heading { fill: var(--ink); font-size: 25px; font-weight: 680; }
+.lane-label { fill: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; }
+.node-name { fill: var(--ink); font-size: 19px; font-weight: 660; }
+.node-detail { fill: var(--muted); font-size: 15px; }
+.code-label { fill: var(--ink); font-family: ui-monospace, monospace; font-size: 19px; font-weight: 650; }</style>
+    <marker id="kov-team-coordination-kov-team-coordination-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path class="arrowhead" d="M0 0 L8 4 L0 8 Z"/>
+    </marker>
+  </defs>
+  <rect class="field" x="0.5" y="0.5" width="759" height="368" rx="14"/>
+  <text class="diagram-heading" x="28" y="48">Parallel work, shared review</text>
+  <path class="link" d="M238 123 H255 Q263 123 263 131 V196 Q263 204 271 204 H290" marker-end="url(#kov-team-coordination-kov-team-coordination-arrow)"/>
+  <path class="link" d="M238 216 H290" marker-end="url(#kov-team-coordination-kov-team-coordination-arrow)"/>
+  <path class="link" d="M238 309 H255 Q263 309 263 301 V236 Q263 228 271 228 H290" marker-end="url(#kov-team-coordination-kov-team-coordination-arrow)"/>
+  <path class="link" d="M490 216 H530" marker-end="url(#kov-team-coordination-kov-team-coordination-arrow)"/>
+  <rect class="node" x="28" y="87" width="210" height="72" rx="8"/>
+  <text class="node-name" x="44" y="116">Billing</text>
+  <text class="node-detail" x="44" y="140">Webhook fix</text>
+  <rect class="node" x="28" y="180" width="210" height="72" rx="8"/>
+  <text class="node-name" x="44" y="209">Authentication</text>
+  <text class="node-detail" x="44" y="233">Key normalisation</text>
+  <rect class="node" x="28" y="273" width="210" height="72" rx="8"/>
+  <text class="node-name" x="44" y="302">Billing events</text>
+  <text class="node-detail" x="44" y="326">New event type</text>
+  <rect class="focus" x="292" y="180" width="198" height="72" rx="8"/>
+  <text class="node-name" x="308" y="209">Kov for each task</text>
+  <text class="node-detail" x="308" y="233">Contract and commit</text>
+  <rect class="node" x="532" y="180" width="200" height="72" rx="8"/>
+  <text class="node-name" x="548" y="209">Review and CI</text>
+  <text class="node-detail" x="548" y="233">Evidence for each commit</text>
+</svg>
