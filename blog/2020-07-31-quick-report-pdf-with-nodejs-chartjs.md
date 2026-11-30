@@ -20,7 +20,7 @@ Concepts:
 
 ## Install
 
-[![nodejs-pdf-report](https://nodei.co/npm/nodejs-pdf-report.png)](https://npmjs.org/package/nodejs-pdf-report)
+[![nodejs-pdf-report](https://nodei.co/npm/nodejs-pdf-report.png)](https://www.npmjs.com/package/nodejs-pdf-report)
 
 ```bash
 npm install --save nodejs-pdf-report
@@ -93,7 +93,7 @@ const reportOptions: ReportOptions = {
 
 ## Screens shot
 
-![output1.png](https://raw.githubusercontent.com/krakenui/nodejs-pdf-report/master/screen-shots/output1.png)
+![PDF report showing the generated chart and table](https://raw.githubusercontent.com/krakenui/octopus-pdf/master/screen-shots/output1.png)
 
 ## API references
 
@@ -123,6 +123,6 @@ const reportOptions: ReportOptions = {
 
 ## 4. References
 
-- [nodejs-pdf-report](https://github.com/krakenui/nodejs-pdf-report)
+- [nodejs-pdf-report](https://github.com/krakenui/octopus-pdf)
 - [Puppeteer](https://github.com/puppeteer/puppeteer)
 - [EJS](https://ejs.co/)

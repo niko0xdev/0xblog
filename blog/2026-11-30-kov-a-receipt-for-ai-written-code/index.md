@@ -28,6 +28,8 @@ I’d keep the shared epic in the team’s tracker and give each workstream its 
 
 Kov gives those conversations a record that can travel with the work. A contract identifies the task, the base commit, the paths an agent may change, and the checks the result must pass. A teammate taking over can read the agreement and the current finding from the worktree. A reviewer can open the report and trace a result to the commit it came from. Both can go straight to the decision they need to make.
 
+<span id="what-i-agree-to-before-the-first-edit"></span>
+
 ## What I’d approve for the webhook fix
 
 “Fix duplicate payments” leaves the agent plenty of room. I’d narrow the task to a single requirement. Two deliveries with the same idempotency key arriving at the same time should result in one transaction. I’d allow edits under `internal/billing/**` and forbid edits under `internal/auth/**`. Then I’d look at the gate command and decide whether it checks the behaviour I care about. That example is based on the integration test in Kov’s repo.
@@ -62,6 +64,8 @@ There’s a simpler kind of handoff I care about, too. If I close one agent sess
 
 [See how Kov binds evidence to a candidate](https://github.com/niko0xdev/kov/blob/main/docs/architecture/README.md)
 
+<span id="my-first-run-ends-locally"></span>
+
 ## Where the team’s merge decision lives
 
 I can run a task locally today and get `LOCAL_DONE` with an evidence report. On a shared repository I’d want another level of assurance. Code under review can run inside a candidate environment, while a trusted verifier handles authenticated approvals, trusted receipts, and the branch and merge-queue controls for the exact candidate. That verifier determines eligibility. The repository’s delivery automation acts on the result.
@@ -73,6 +77,8 @@ Kov ships a Rust CLI, host integrations, and a GitHub workflow example. The exam
 If I pilot this with a team, I’ll look at time spent waiting on review, how often people have to ask what was approved, and how often a changed candidate reaches the queue with stale evidence. Those measurements would tell me how much coordination work Kov is actually taking off people’s desks.
 
 [Read what the GitHub integration requires](https://github.com/niko0xdev/kov/tree/main/integrations/github)
+
+<span id="try-it-on-a-small-change"></span>
 
 ## Try one handoff first
 

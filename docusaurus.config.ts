@@ -2,7 +2,7 @@ import { themes as prismThemes } from "prism-react-renderer";
 import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 
-import tailwindPlugin from "./plugins/tailwind-config.cjs";
+import { themeBootstrap } from "./src/styles/theme-bootstrap";
 
 const config: Config = {
   title: "Niko Blog",
@@ -20,6 +20,8 @@ const config: Config = {
   // If you aren't using GitHub pages, you don't need these.
   organizationName: "niko0xdev", // Usually your GitHub org/user name.
   projectName: "0xblog", // Usually your repo name.
+
+  headTags: [{ tagName: "script", attributes: {}, innerHTML: themeBootstrap }],
 
   onBrokenLinks: "throw",
   onBrokenAnchors: "throw",
@@ -61,15 +63,14 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: "img/logo.jpg",
+    colorMode: { respectPrefersColorScheme: true },
+    image: "img/social.png",
     navbar: {
-      title: "Niko Blog",
-      logo: {
-        alt: "",
-        src: "img/logo.jpg",
-      },
+      title: "0xNIKO",
       items: [
-        { to: "https://0xniko.space", label: "About me", position: "left" },
+        { href: "https://0xniko.space/", label: "Portfolio", position: "left", target: "_self" },
+        { to: "/archive/", label: "Archive", position: "left" },
+        { to: "/tags/", label: "Topics", position: "left" },
         {
           href: "https://github.com/niko0xdev",
           label: "GitHub",
@@ -126,8 +127,6 @@ const config: Config = {
       theme: { light: "neutral", dark: "forest" },
     },
   } satisfies Preset.ThemeConfig,
-
-  plugins: [tailwindPlugin],
 
   markdown: {
     hooks: { onBrokenMarkdownLinks: "throw" },

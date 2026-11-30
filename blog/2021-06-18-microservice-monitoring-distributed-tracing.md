@@ -15,7 +15,7 @@ tags:
 authors: [niko]
 ---
 
-[![distributed-trace-diagram.png](/img/clm/distributed-trace-diagram.png)](/img/clm/distributed-trace-diagram.png)
+<a href="/img/clm/distributed-trace-diagram.png"><img src="/img/clm/distributed-trace-diagram.png" alt="Distributed request trace across multiple services" loading="lazy" /></a>
 
 <!-- truncate -->
 
@@ -64,7 +64,7 @@ To make the trace identifiable across all the different components in your appli
 
 **[W3C Trace Context](https://www.w3.org/TR/trace-context)** is becoming the standard for propagating trace context across process boundaries. It lets all tracers and agents that conform to the standard participate in a trace, with trace data propagated from the root service all the way to the terminal service. New Relic supports the W3C Trace Context standard for distributed tracing.
 
-[![span_contenxt.PNG](/img/clm/span_contenxt.PNG)](/img/clm/span_contenxt.PNG)
+<a href="/img/clm/span_contenxt.PNG"><img src="/img/clm/span_contenxt.PNG" alt="Trace identifiers and their span context" loading="lazy" /></a>
 
 The diagram in Figure 1 represents a sample trace. A trace is a collection of linked spans, which are named and timed operations that represent a unit of work in the request. A span that isn’t the child of any other span is the parent span, or root span, of the trace. The root span describes the end-to-end latency of the entire trace, with child spans representing sub-operations.
 
@@ -72,12 +72,12 @@ To put this in more concrete terms, consider the request flow of a system that y
 
 A simplified diagram of this system, and a trace of a request through it, appears in the following figure. As you can see, each operation generates a span to represent the work being done during its execution. These spans have implicit relationships (parent-child) both from the beginning of the entire request at the client, but also from individual services in the trace. Traces are composable in this way: a valid trace consists of valid sub-traces.
 
-[![logical_diagram.PNG](/img/clm/logical_diagram.PNG)](/img/clm/logical_diagram.PNG)
-[![service_traces.PNG](/img/clm/service_traces.PNG)](/img/clm/service_traces.PNG)
+<a href="/img/clm/logical_diagram.PNG"><img src="/img/clm/logical_diagram.PNG" alt="Logical diagram of a distributed trace" loading="lazy" /></a>
+<a href="/img/clm/service_traces.PNG"><img src="/img/clm/service_traces.PNG" alt="Service traces across multiple spans" loading="lazy" /></a>
 
 ### Tracing spans
 
-[![distributed-trace.png](/img/clm/spans-traces.png)](/img/clm/spans-traces.png)
+<a href="/img/clm/spans-traces.png"><img src="/img/clm/spans-traces.png" alt="A trace composed of parent and child spans" loading="lazy" /></a>
 
 To clear about spans context, we using OpenTelemetry for this explain.
 
@@ -126,7 +126,7 @@ Kafka uses “topics” — a category or feed name to which records are publish
 
 ### Open distro for tracing with ELK stack
 
-[![distributed-trace.png](/img/clm/ta-kibana-trace.png)](/img/clm/ta-kibana-trace.png)
+<a href="/img/clm/ta-kibana-trace.png"><img src="/img/clm/ta-kibana-trace.png" alt="Example trace visualisation in Kibana" loading="lazy" /></a>
 
 Trace Analytics provides a way to ingest and visualize OpenTelemetry data in Open Distro for Elasticsearch. This data can help you find and fix performance problems in distributed applications.
 

@@ -145,6 +145,6 @@ forkJoin(
 
 ### 4. References
 
-- [RxJS Subscription](http://reactivex.io/rxjs/class/es6/Subscription.js~Subscription.html)
-- [Rxjs Observable](http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method-map)
-- [Rxjs ConcatMap](http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method-concatMap)
+- [RxJS Subscription](https://rxjs.dev/api/index/class/Subscription)
+- [Rxjs Observable](https://rxjs.dev/api/operators/map)
+- [Rxjs ConcatMap](https://rxjs.dev/api/operators/concatMap)
